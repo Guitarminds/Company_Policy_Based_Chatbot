@@ -1,0 +1,375 @@
+ABC COMPANY
+EMPLOYEE POLICY HANDBOOK
+Demo Document for RAG Chatbot Testing
+
+Document ID: ABC-HR-POL-001
+Version: 1.0
+Effective Date: 1 January 2026
+Last Reviewed: 1 January 2026
+Owner: Human Resources Department
+
+IMPORTANT NOTICE
+This is a fictional sample policy document created for software development, testing, and retrieval-augmented generation (RAG) demonstrations. ABC Company is fictional. These policies are illustrative only and are not legal, tax, or employment advice. Replace this content with approved company policies before using a chatbot in a real workplace.
+
+============================================================
+1. COMPANY OVERVIEW
+============================================================
+
+ABC Company provides business technology, consulting, and customer support services. The company aims to maintain a respectful, safe, inclusive, and productive workplace.
+
+These policies apply to all full-time and part-time employees, unless a section states otherwise. Contractors, interns, and temporary workers must follow the workplace conduct, information security, confidentiality, and safety requirements that apply to their engagement.
+
+If a local law or signed employment agreement provides a greater employee benefit or imposes a stricter requirement, the applicable law or agreement takes precedence over this sample handbook.
+
+============================================================
+2. WORKING HOURS AND ATTENDANCE
+============================================================
+
+2.1 Standard Working Hours
+The standard work schedule is Monday to Friday, from 9:00 AM to 6:00 PM, including a one-hour lunch break. The normal working week is 40 hours.
+
+2.2 Attendance
+Employees must record their attendance using the company-approved attendance system. Employees are responsible for ensuring that their attendance records are accurate.
+
+2.3 Late Arrival
+Employees who expect to arrive more than 15 minutes late should inform their manager as soon as possible. Repeated lateness may be discussed with the employee and may lead to corrective action.
+
+2.4 Early Departure
+Employees who need to leave before the end of their scheduled working hours must obtain approval from their manager, except in an emergency. The employee should record the time away according to the attendance procedure.
+
+2.5 Absence Without Notice
+If an employee cannot attend work unexpectedly, the employee must notify their manager and the HR department as soon as reasonably possible, preferably before the scheduled start time.
+
+2.6 Overtime
+Overtime must be approved by the manager before it is worked, except where an emergency makes prior approval impractical. Overtime compensation or time off will be handled according to the employee's agreement and applicable law.
+
+============================================================
+3. LEAVE POLICY
+============================================================
+
+3.1 Annual Leave
+Eligible full-time employees receive 18 working days of annual leave per calendar year. Annual leave is credited monthly at a rate of 1.5 days per completed month of service.
+
+3.2 Applying for Annual Leave
+Employees should submit annual leave requests through the HR system at least 7 calendar days before the requested leave date. Managers review requests based on staffing requirements and the employee's available balance.
+
+3.3 Sick Leave
+Eligible employees receive 10 working days of sick leave per calendar year. Employees should inform their manager as soon as possible when taking sick leave. A medical certificate may be requested for an absence of more than 2 consecutive working days, subject to applicable law.
+
+3.4 Casual Leave
+Eligible employees receive 6 working days of casual leave per calendar year. Casual leave is intended for personal matters that require short-notice time away from work. Employees should request approval before taking casual leave whenever practical.
+
+3.5 Public Holidays
+The company observes the public holidays announced for the employee's assigned work location. HR publishes the annual holiday calendar.
+
+3.6 Leave Approval
+Submitting a leave request does not mean it has been approved. Employees must wait for confirmation from their manager or the HR system before treating planned leave as approved.
+
+3.7 Leave During Notice Period
+Leave during a notice period requires manager and HR approval and is subject to the employee's agreement and applicable law.
+
+3.8 Leave Balance and Carry Forward
+Unused annual leave may be carried forward up to a maximum of 5 days into the next calendar year. Any additional treatment of unused leave will follow the employee's agreement and applicable law. Sick leave and casual leave are not carried forward under this sample policy.
+
+============================================================
+4. REMOTE WORK AND HYBRID WORK
+============================================================
+
+4.1 Eligibility
+Remote or hybrid work is available only for roles and employees approved by the department manager and HR. Approval depends on job responsibilities, performance requirements, customer commitments, and information security needs.
+
+4.2 Availability
+Employees working remotely must be reachable during their agreed working hours and attend scheduled meetings. Employees must keep their work calendar up to date.
+
+4.3 Work Environment
+Employees must maintain a reasonably quiet, safe, and professional workspace. Company devices and confidential information must be protected from access by unauthorized people.
+
+4.4 Location Changes
+Employees must obtain manager approval before working from a different city or country. Certain locations may be restricted because of legal, tax, security, or customer requirements.
+
+4.5 Equipment
+The company may provide a laptop and other equipment based on role requirements. Employees must take reasonable care of company equipment and report loss, theft, or damage promptly.
+
+============================================================
+5. CODE OF CONDUCT
+============================================================
+
+5.1 Professional Behaviour
+Employees must behave honestly, respectfully, and professionally when dealing with colleagues, customers, vendors, and members of the public.
+
+5.2 Respectful Workplace
+Harassment, bullying, discrimination, intimidation, threats, and retaliation are prohibited. Employees should report concerns to HR or through the designated reporting channel.
+
+5.3 Equal Opportunity
+ABC Company makes employment decisions based on job-related qualifications, skills, performance, and business needs. Discrimination based on protected characteristics is prohibited.
+
+5.4 Conflicts of Interest
+Employees must disclose actual, potential, or perceived conflicts of interest to their manager or HR. Employees must not use their position for personal gain or make business decisions that improperly benefit themselves, relatives, or close associates.
+
+5.5 Gifts and Hospitality
+Employees must not request gifts, money, favours, or personal benefits from customers or suppliers. Gifts with an estimated value above INR 2,000 must be disclosed to the manager and HR before acceptance, where practical. Cash gifts must not be accepted.
+
+5.6 Company Property
+Company property, accounts, software, devices, and facilities must be used responsibly and primarily for authorized business purposes. Limited personal use is permitted only where it does not interfere with work, create risk, or violate another policy.
+
+5.7 Dress and Appearance
+Employees should dress appropriately for their role, workplace, customer interactions, and safety requirements. Managers may communicate additional requirements for specific events or locations.
+
+============================================================
+6. INFORMATION SECURITY AND DATA PRIVACY
+============================================================
+
+6.1 Passwords
+Employees must use strong, unique passwords for company accounts. Passwords must not be shared with colleagues, friends, family members, or anyone claiming to be IT support.
+
+6.2 Multi-Factor Authentication
+Employees must enable and use multi-factor authentication on company accounts wherever it is supported or required.
+
+6.3 Device Security
+Employees must use company-approved devices and security software for business activities. Devices must be locked when unattended. Employees must not disable endpoint protection, firewall, encryption, or other required security controls.
+
+6.4 Data Classification
+Company information is classified into the following categories:
+
+Public: Information approved for public release.
+Internal: Information intended for employees and approved business partners.
+Confidential: Sensitive business, customer, employee, financial, or operational information that requires restricted access.
+Restricted: Highly sensitive information requiring explicit authorization and additional safeguards.
+
+6.5 Sharing Information
+Employees must share confidential or restricted information only with authorized recipients who need it for legitimate business purposes. Use approved company storage and communication tools.
+
+6.6 Personal Data
+Employees must access personal data only when required for their job. Personal data must be collected, used, stored, and shared according to company procedures and applicable privacy laws.
+
+6.7 Phishing and Suspicious Messages
+Employees must not open suspicious attachments, click unknown links, or provide credentials in response to unexpected requests. Suspicious messages should be reported to the IT Security team.
+
+6.8 Security Incident Reporting
+Any suspected data leak, lost device, malware infection, unauthorized account access, or accidental disclosure must be reported to the IT Service Desk or IT Security team immediately. Employees should not attempt to hide or independently investigate a suspected incident.
+
+6.9 Removable Storage
+Use of USB drives and other removable storage devices requires approval from IT. Only company-approved encrypted devices may be used for transferring company data.
+
+6.10 Artificial Intelligence Tools
+Employees may use only AI tools approved by the company for business work. Confidential, restricted, customer, or personal data must not be entered into public AI services unless the company has explicitly approved that use and the relevant safeguards are in place.
+
+============================================================
+7. IT AND ACCEPTABLE USE POLICY
+============================================================
+
+7.1 Company Accounts
+Company accounts are provided for authorized business activities. Employees must not allow another person to use their account.
+
+7.2 Software Installation
+Employees must not install unlicensed, pirated, or unauthorized software on company devices. Software installation requests must be submitted to the IT Service Desk.
+
+7.3 Internet and Email
+Company internet and email services must not be used to access, create, or distribute unlawful, abusive, discriminatory, or offensive material. Employees should remain alert to suspicious email requests.
+
+7.4 Technical Support
+Employees should report technical problems through the IT Service Desk portal. Each request should include a clear description, relevant error message, affected device or application, and business impact. Employees must not share their password in a support ticket.
+
+7.5 Access Control
+Access to systems and data is granted according to job responsibilities. Employees must not attempt to bypass access controls or access information without authorization. Managers must notify IT and HR when an employee changes roles or leaves the company so access can be reviewed or removed.
+
+============================================================
+8. EXPENSE AND REIMBURSEMENT POLICY
+============================================================
+
+8.1 Eligible Expenses
+Reasonable business expenses incurred for approved company activities may be reimbursed when supported by valid receipts and submitted according to the expense procedure.
+
+8.2 Approval
+Business travel and any single expense above INR 5,000 require manager approval before the expense is incurred, except in an emergency.
+
+8.3 Submission Deadline
+Employees should submit expense claims within 30 calendar days after the expense date.
+
+8.4 Required Documentation
+Expense claims must include the date, amount, business purpose, expense category, and itemized receipt where available.
+
+8.5 Non-Reimbursable Expenses
+Personal shopping, entertainment unrelated to business, traffic fines, personal subscriptions, and expenses for family members are not reimbursable unless an authorized written exception applies.
+
+8.6 False Claims
+Knowingly submitting false, altered, duplicated, or misleading expense claims is prohibited and may result in corrective action.
+
+============================================================
+9. BUSINESS TRAVEL POLICY
+============================================================
+
+9.1 Travel Approval
+Business travel must be approved by the employee's manager before booking. International travel also requires HR and the relevant business head's approval.
+
+9.2 Booking
+Employees should use the company's approved travel process and preferred suppliers. Travel should be booked at a reasonable cost while considering safety, schedule, and business requirements.
+
+9.3 Accommodation
+Hotel accommodation must comply with the travel budget communicated by the company for the destination. Exceptions require prior approval.
+
+9.4 Travel Safety
+Employees must follow local laws and safety guidance while travelling. Any travel-related emergency, accident, or serious disruption must be reported to the manager as soon as possible.
+
+9.5 Claims
+Travel expenses must be documented and submitted under the expense and reimbursement policy.
+
+============================================================
+10. PERFORMANCE MANAGEMENT AND LEARNING
+============================================================
+
+10.1 Performance Reviews
+Managers should conduct at least one formal performance review every 6 months. Reviews may cover objectives, work quality, collaboration, attendance, skills, and development needs.
+
+10.2 Goal Setting
+Employees and managers should agree on measurable goals that are relevant to the employee's role and team priorities.
+
+10.3 Feedback
+Managers should provide timely, constructive feedback. Employees are encouraged to raise questions and discuss obstacles that affect their work.
+
+10.4 Training
+Employees may request role-related training through their manager or HR. Approval depends on business needs, budget, and course relevance.
+
+10.5 Performance Improvement
+Where performance does not meet reasonable role expectations, the manager may establish a performance improvement plan. The plan should describe the areas requiring improvement, expected outcomes, support available, review dates, and consequences of insufficient improvement.
+
+============================================================
+11. COMPENSATION AND PAYROLL
+============================================================
+
+11.1 Salary Payment
+Salary is normally paid monthly, on the last working day of the month, subject to payroll processing and bank schedules.
+
+11.2 Payslips
+Employees can access payslips through the company payroll portal. Employees should review their payslips and report suspected errors to HR or Payroll.
+
+11.3 Payroll Queries
+Questions about salary, deductions, tax documents, or bank details should be submitted to the Payroll team through the official HR portal.
+
+11.4 Bank Account Changes
+Employees must update bank account information only through the approved secure HR process. Employees should never send full banking credentials or passwords by email or chat.
+
+11.5 Deductions
+Mandatory deductions and other authorized deductions will be processed according to applicable law and the employee's agreement.
+
+============================================================
+12. HEALTH, SAFETY, AND WELL-BEING
+============================================================
+
+12.1 General Safety
+Employees must follow workplace safety instructions, keep work areas reasonably clear, and report hazards to Facilities or their manager.
+
+12.2 Emergencies
+In the event of fire, medical emergency, or other immediate danger, employees should follow local emergency procedures and contact emergency services where necessary.
+
+12.3 Accidents and Injuries
+Work-related accidents, injuries, and near misses must be reported to the manager and HR as soon as possible.
+
+12.4 Workplace Facilities
+Employees must use office facilities responsibly and follow building access, visitor, and evacuation procedures.
+
+12.5 Well-Being
+Employees may contact HR to ask about available well-being resources or support arrangements. Requests will be handled with appropriate discretion.
+
+============================================================
+13. CONFIDENTIALITY AND INTELLECTUAL PROPERTY
+============================================================
+
+13.1 Confidentiality
+Employees must protect non-public company and customer information during and after employment. Confidential information must not be disclosed to unauthorized people.
+
+13.2 Work Product
+Work created by an employee as part of their assigned duties or using company resources may be subject to ownership terms in the employee's agreement and applicable law.
+
+13.3 External Publications
+Employees must obtain written approval before publishing non-public company information, customer details, internal screenshots, or business materials.
+
+13.4 Return of Property
+When employment ends, employees must return company devices, identity cards, documents, keys, storage media, and other company property. Company information must not be retained in personal accounts or devices.
+
+============================================================
+14. SOCIAL MEDIA AND PUBLIC COMMUNICATION
+============================================================
+
+14.1 Personal Opinions
+Employees may express personal opinions online but must not imply that they are speaking on behalf of ABC Company unless authorized.
+
+14.2 Confidential Information
+Employees must not post confidential company information, customer information, internal documents, passwords, or private workplace discussions on social media.
+
+14.3 Official Statements
+Only employees authorized by the company may issue official public statements, respond to media inquiries, or publish content through official company channels.
+
+============================================================
+15. RESIGNATION, NOTICE PERIOD, AND EXIT PROCESS
+============================================================
+
+15.1 Resignation
+Employees who wish to resign should submit written notice to their manager and HR through the official process.
+
+15.2 Notice Period
+The required notice period is the period stated in the employee's signed employment agreement. Employees should consult their agreement or HR for the applicable duration.
+
+15.3 Handover
+Before the final working day, employees must complete reasonable handover activities, document ongoing work, and return company property.
+
+15.4 Final Settlement
+Final salary, eligible reimbursements, deductions, and other settlement items will be processed according to the employee's agreement and applicable law.
+
+15.5 Employment Verification
+Requests for employment verification or reference information should be directed to HR. Only authorized representatives may provide official employment confirmations.
+
+============================================================
+16. COMPLAINTS, GRIEVANCES, AND DISCIPLINARY PROCESS
+============================================================
+
+16.1 Raising a Concern
+Employees may raise workplace concerns with their manager, HR, or the designated reporting channel. If the concern involves the employee's manager, the employee may contact HR directly.
+
+16.2 Confidential Handling
+The company will handle reports as discreetly as reasonably possible. Information may be shared with people who need it to review or resolve the concern.
+
+16.3 Non-Retaliation
+Retaliation against an employee who raises a concern in good faith or participates in an investigation is prohibited.
+
+16.4 Review Process
+The company may review relevant records, speak with involved individuals, and take other reasonable steps to understand the concern. Employees are expected to cooperate honestly.
+
+16.5 Corrective Action
+Depending on the facts and applicable requirements, corrective action may include coaching, a written warning, a performance improvement plan, suspension where permitted, or termination of employment. The action taken will depend on the circumstances and applicable law.
+
+============================================================
+17. POLICY QUESTIONS AND CONTACTS
+============================================================
+
+For questions about this handbook, employees should contact the relevant team:
+
+Human Resources: hr@abc-company.example
+Payroll: payroll@abc-company.example
+IT Service Desk: ithelp@abc-company.example
+IT Security: security@abc-company.example
+Facilities: facilities@abc-company.example
+
+These email addresses use the reserved example domain and are placeholders, not functioning contact addresses.
+
+============================================================
+18. POLICY ADMINISTRATION
+============================================================
+
+18.1 Policy Owner
+The Human Resources Department is responsible for maintaining this handbook in coordination with relevant departments.
+
+18.2 Changes
+ABC Company may revise, replace, or withdraw policies as business needs or legal requirements change. Updated policies should be published through the official employee communication channel.
+
+18.3 Questions and Interpretation
+If an employee is unsure how a policy applies, the employee should ask HR or the relevant policy owner before taking action. A chatbot or search tool may help locate policy information but does not replace an authorized HR, Legal, Payroll, or IT decision.
+
+18.4 Version Control
+Document ID: ABC-HR-POL-001
+Version: 1.0
+Effective Date: 1 January 2026
+Review Cycle: Annual
+Policy Owner: Human Resources Department
+
+END OF DOCUMENT
